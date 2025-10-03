@@ -1,7 +1,9 @@
+    //3.a
 public class Room {
     private int numberOfLamps;
     private int numberOfWindows;
 
+    //3.b
     public Room(int numberOfLamps, int numberOfWindows) {
         this.numberOfLamps = numberOfLamps;
         this.numberOfWindows = numberOfWindows;

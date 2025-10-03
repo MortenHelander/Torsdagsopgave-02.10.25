@@ -1,14 +1,17 @@
 import java.util.ArrayList;
 
+    //3.d
 public class Building {
     private ArrayList<Room>rooms=new ArrayList<>();
     private int numberOfFloors;
 
+    //3.e
     public Building(ArrayList<Room> rooms, int numberOfFloors) {
         this.rooms = rooms;
         this.numberOfFloors = numberOfFloors;
     }
 
+    //3.f
     public ArrayList<Room> getRooms() {
         return rooms;
     }

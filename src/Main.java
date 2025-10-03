@@ -4,14 +4,17 @@ public class Main {
     public static void main(String[] args) {
         //Create ArrayList of rooms.
         ArrayList<Room>rooms=new ArrayList<>();
+        //3.g
         //Create individual rooms.
         Room room1 = new Room(2, 3);
         Room room2 = new Room(1, 0);
         Room room3 = new Room(4, 2);
+        //3.h
         //Add rooms to ArrayList.
         rooms.add(room1);
         rooms.add(room2);
         rooms.add(room3);
+        //3.i
         //Create building made from rooms and number of floors.
         Building susBuilding = new Building(rooms, 4);
         Building notSusBuilding = new Building(rooms, 3);
@@ -28,6 +31,7 @@ public class Main {
         isNormal(normalBuilding);
     }
 
+    //3.j
     public static int countLampsInBuilding(Building building){
         int numberOfLamps=0;
         for(Room e : building.getRooms()){
@@ -49,7 +53,7 @@ public class Main {
         }
 
 
-
+        //3.k
      public static boolean isNormal(Building building){
         if(building.getNumberOfFloors()<=building.getRooms().size()){
             System.out.println("There is a normal amount of rooms in the building.");
