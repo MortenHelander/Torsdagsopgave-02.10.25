@@ -9,21 +9,30 @@ public class Main {
         Room room1 = new Room(2, 3);
         Room room2 = new Room(1, 0);
         Room room3 = new Room(4, 2);
-        //3.h
-        //Add rooms to ArrayList.
-        rooms.add(room1);
-        rooms.add(room2);
-        rooms.add(room3);
+        Room room4 = new Room(4, 1);
         //3.i
         //Create building made from rooms and number of floors.
-        Building susBuilding = new Building(rooms, 4);
-        Building notSusBuilding = new Building(rooms, 3);
-        Building normalBuilding = new Building(rooms, 1);
+        Building susBuilding = new Building(4);
+        Building notSusBuilding = new Building(3);
+        Building normalBuilding = new Building(1);
+        //Building1
+        susBuilding.addRoom(room1);
+        susBuilding.addRoom(room2);
+        susBuilding.addRoom(room3);
+        susBuilding.addRoom(room4);
+        //Building2
+        notSusBuilding.addRoom(room1);
+        notSusBuilding.addRoom(room2);
+        notSusBuilding.addRoom(room3);
+        //Building3
+        normalBuilding.addRoom(room1);
+        normalBuilding.addRoom(room2);
+        normalBuilding.addRoom(room3);
 
         //Call methods.
-        System.out.println("The number of lamps in the building is: "+ countLampsInBuilding(susBuilding));
-        System.out.println("The number of windows in the building is: "+ countWindowsInBuilding(susBuilding));
-        System.out.println("The number of rooms in the building is: "+ countRoomsInBuilding(rooms));
+        System.out.println("The number of lamps in the building is: "+ susBuilding.countLamps());
+        System.out.println("The number of windows in the building is: "+ susBuilding.countWindows());
+        System.out.println("The number of rooms in the building is: "+ susBuilding.countRooms());
 
         //Test if building check methods works.
         isNormal(susBuilding);
@@ -31,29 +40,7 @@ public class Main {
         isNormal(normalBuilding);
     }
 
-    //3.j
-    public static int countLampsInBuilding(Building building){
-        int numberOfLamps=0;
-        for(Room e : building.getRooms()){
-            numberOfLamps += e.getNumberOfLamps();
-        }
-        return numberOfLamps;
-    }
-
-    public static int countWindowsInBuilding(Building building){
-        int numberOfWindows=0;
-        for(Room e : building.getRooms() ){
-            numberOfWindows += e.getNumberOfWindows();
-        }
-        return numberOfWindows;
-    }
-
-    public static int countRoomsInBuilding(ArrayList<Room> rooms){
-        return rooms.size();
-        }
-
-
-        //3.k
+    //3.k
      public static boolean isNormal(Building building){
         if(building.getNumberOfFloors()<=building.getRooms().size()){
             System.out.println("There is a normal amount of rooms in the building.");

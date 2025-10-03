@@ -13,6 +13,7 @@ public class Room {
         return numberOfLamps;
     }
 
+
     public void setNumberOfLamps(int numberOfLamps) {
         this.numberOfLamps = numberOfLamps;
     }
